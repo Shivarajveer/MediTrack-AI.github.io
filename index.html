@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0F172A" />
+    <meta
+      name="description"
+      content="MediTrack AI — AI-powered medicine reminders, smart alerts, and health tracking in one app."
+    />
+    <title>MediTrack AI — Never Miss Your Medication Again</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-elevates>
+      <div class="container">
+        <nav class="nav" aria-label="Primary">
+          <a class="brand" href="#top" aria-label="MediTrack AI Home">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 2.5c4.8 0 8.7 3.9 8.7 8.7 0 5.6-4.6 10.2-8.2 12.1a1 1 0 0 1-1 0C7.9 21.4 3.3 16.8 3.3 11.2 3.3 6.4 7.2 2.5 12 2.5Z"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                />
+                <path
+                  d="M9.1 12.1h2.2V9.9h1.4v2.2h2.2v1.4h-2.2v2.2h-1.4v-2.2H9.1v-1.4Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </span>
+            <span class="brand__text">MediTrack AI</span>
+          </a>
+
+          <button
+            class="nav__toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="navMenu"
+          >
+            <span class="sr-only">Open menu</span>
+            <span class="hamburger" aria-hidden="true"></span>
+          </button>
+
+          <div id="navMenu" class="nav__menu">
+            <a class="nav__link" href="#features">Features</a>
+            <a class="nav__link" href="#how">How it works</a>
+            <a class="nav__link" href="#preview">App preview</a>
+            <a class="nav__link" href="#testimonials">Testimonials</a>
+            <a class="nav__link" href="#pricing">Pricing</a>
+            <a class="btn btn--sm btn--primary" href="#cta">Get Started</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="top" class="hero">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <div class="badge reveal">
+              <span class="dot" aria-hidden="true"></span>
+              <span>HIPAA-minded design • Privacy-first</span>
+            </div>
+
+            <h1 class="hero__title reveal">
+              Never Miss Your Medication Again
+            </h1>
+            <p class="hero__subtitle reveal">
+              AI-powered reminders, smart alerts, and health tracking in one app.
+            </p>
+
+            <div class="hero__cta reveal">
+              <a class="btn btn--primary" href="#pricing">Get Started</a>
+              <button class="btn btn--ghost" type="button" data-open-modal>
+                Watch Demo
+              </button>
+            </div>
+
+            <div class="trust reveal" aria-label="Trust highlights">
+              <div class="trust__item">
+                <span class="trust__num">4.9</span>
+                <span class="trust__label">App Store rating</span>
+              </div>
+              <div class="trust__item">
+                <span class="trust__num">2M+</span>
+                <span class="trust__label">Reminders delivered</span>
+              </div>
+              <div class="trust__item">
+                <span class="trust__num">24/7</span>
+                <span class="trust__label">Smart alerting</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__visual reveal" aria-label="App preview">
+            <div class="phone">
+              <div class="phone__frame" aria-hidden="true">
+                <div class="phone__notch"></div>
+                <div class="phone__screen">
+                  <div class="ui">
+                    <div class="ui__top">
+                      <div class="ui__title">Today</div>
+                      <div class="ui__pill">
+                        <span class="ui__pillDot" aria-hidden="true"></span>
+                        On track
+                      </div>
+                    </div>
+
+                    <div class="ui__card ui__card--primary">
+                      <div class="ui__cardRow">
+                        <div class="ui__icon">
+                          <svg viewBox="0 0 24 24" fill="none">
+                            <path
+                              d="M12 22a9 9 0 1 0-9-9 9 9 0 0 0 9 9Z"
+                              stroke="currentColor"
+                              stroke-width="1.6"
+                            />
+                            <path
+                              d="M12 7v6l4 2"
+                              stroke="currentColor"
+                              stroke-width="1.6"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            />
+                          </svg>
+                        </div>
+                        <div class="ui__meta">
+                          <div class="ui__label">Next dose</div>
+                          <div class="ui__value">Metformin • 8:30 AM</div>
+                        </div>
+                      </div>
+                      <div class="ui__actions">
+                        <button class="miniBtn miniBtn--solid" type="button">
+                          Mark taken
+                        </button>
+                        <button class="miniBtn" type="button">Snooze</button>
+                      </div>
+                    </div>
+
+                    <div class="ui__grid">
+                      <div class="ui__card">
+                        <div class="ui__smallTitle">Heart rate</div>
+                        <div class="ui__big">72</div>
+                        <div class="ui__muted">bpm • steady</div>
+                        <div class="spark" aria-hidden="true"></div>
+                      </div>
+                      <div class="ui__card">
+                        <div class="ui__smallTitle">Streak</div>
+                        <div class="ui__big">12</div>
+                        <div class="ui__muted">days in a row</div>
+                        <div class="rings" aria-hidden="true">
+                          <span></span><span></span><span></span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="ui__list">
+                      <div class="ui__listItem">
+                        <span class="chip chip--cyan">9:00</span>
+                        <span class="ui__listText">Vitamin D</span>
+                        <span class="status status--ok">Done</span>
+                      </div>
+                      <div class="ui__listItem">
+                        <span class="chip chip--indigo">1:00</span>
+                        <span class="ui__listText">Atorvastatin</span>
+                        <span class="status">Upcoming</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="phone__glow" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2 class="section__title">Built for real life</h2>
+            <p class="section__subtitle">
+              Gentle nudges when you need them, confidence when you don’t.
+            </p>
+          </div>
+
+          <div class="grid grid--4">
+            <article class="card reveal" data-tilt>
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 22a9 9 0 1 0-9-9 9 9 0 0 0 9 9Z"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <path
+                    d="M12 7v6l4 2"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="card__title">Smart Reminders</h3>
+              <p class="card__text">
+                Adaptive schedules that learn your routine and reduce alert
+                fatigue.
+              </p>
+            </article>
+
+            <article class="card reveal" data-tilt>
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M4 19V5"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M4 19h16"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M7 15l3-4 3 2 4-6"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M19 7v4h-4"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="card__title">Health Insights</h3>
+              <p class="card__text">
+                Clear, personalized trends across meds, vitals, and symptoms.
+              </p>
+            </article>
+
+            <article class="card reveal" data-tilt>
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M22 21v-2a4 4 0 0 0-3-3.87"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M16 3.13a4 4 0 0 1 0 7.75"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="card__title">Family Tracking</h3>
+              <p class="card__text">
+                Get peace of mind with optional check-ins for loved ones.
+              </p>
+            </article>
+
+            <article class="card reveal" data-tilt>
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 9v4"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M12 17h.01"
+                    stroke="currentColor"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M10.3 3.7 2.6 17a2 2 0 0 0 1.7 3h15.4a2 2 0 0 0 1.7-3L13.7 3.7a2 2 0 0 0-3.4 0Z"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="card__title">Emergency Alerts</h3>
+              <p class="card__text">
+                Escalation logic for missed critical meds—configurable and
+                respectful.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="how" class="section section--alt">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2 class="section__title">How it works</h2>
+            <p class="section__subtitle">
+              Setup in minutes. Stay consistent for months.
+            </p>
+          </div>
+
+          <ol class="steps" aria-label="How MediTrack AI works">
+            <li class="step reveal">
+              <div class="step__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M8 7h8"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M8 11h8"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M8 15h5"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M6 3h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="step__body">
+                <h3 class="step__title">Add Medicines</h3>
+                <p class="step__text">
+                  Scan a label or search the library—dosages and instructions
+                  auto-fill.
+                </p>
+              </div>
+            </li>
+
+            <li class="step reveal">
+              <div class="step__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 22a9 9 0 1 0-9-9 9 9 0 0 0 9 9Z"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <path
+                    d="M12 7v6l4 2"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="step__body">
+                <h3 class="step__title">Set Schedule</h3>
+                <p class="step__text">
+                  Choose times, smart windows, or “after meals”—MediTrack AI
+                  adapts.
+                </p>
+              </div>
+            </li>
+
+            <li class="step reveal">
+              <div class="step__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 7h18s-3 0-3-7Z"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M13.73 21a2 2 0 0 1-3.46 0"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <div class="step__body">
+                <h3 class="step__title">Get Notified</h3>
+                <p class="step__text">
+                  Smart alerts that escalate only when needed, with clear next
+                  steps.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="preview" class="section">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2 class="section__title">App preview</h2>
+            <p class="section__subtitle">
+              A realistic UI designed for speed, clarity, and calm.
+            </p>
+          </div>
+
+          <div class="carousel reveal" aria-label="App preview carousel">
+            <div class="carousel__frame">
+              <div class="carousel__track" data-carousel-track>
+                <article class="shot">
+                  <div class="shot__mock">
+                    <div class="shot__top">
+                      <div class="shot__h">Medication timeline</div>
+                      <div class="shot__kpi">
+                        <span class="chip chip--indigo">Streak 12</span>
+                        <span class="chip chip--cyan">On time 93%</span>
+                      </div>
+                    </div>
+                    <div class="shot__timeline" aria-hidden="true">
+                      <div class="line"></div>
+                      <div class="event done">
+                        <span class="t">9:00</span><span class="n">Vitamin D</span>
+                      </div>
+                      <div class="event next">
+                        <span class="t">13:00</span
+                        ><span class="n">Atorvastatin</span>
+                      </div>
+                      <div class="event">
+                        <span class="t">20:30</span
+                        ><span class="n">Metformin</span>
+                      </div>
+                    </div>
+                    <div class="shot__footer">
+                      <button class="miniBtn miniBtn--solid" type="button">
+                        Add medicine
+                      </button>
+                      <button class="miniBtn" type="button">View insights</button>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="shot">
+                  <div class="shot__mock">
+                    <div class="shot__top">
+                      <div class="shot__h">Health insights</div>
+                      <div class="shot__kpi">
+                        <span class="chip chip--cyan">HR 72</span>
+                        <span class="chip chip--indigo">Sleep 7.4h</span>
+                      </div>
+                    </div>
+                    <div class="shot__chart" aria-hidden="true">
+                      <div class="bars">
+                        <span style="--h: 42%"></span>
+                        <span style="--h: 58%"></span>
+                        <span style="--h: 47%"></span>
+                        <span style="--h: 72%"></span>
+                        <span style="--h: 66%"></span>
+                        <span style="--h: 80%"></span>
+                        <span style="--h: 62%"></span>
+                      </div>
+                    </div>
+                    <div class="shot__cards">
+                      <div class="tinyCard">
+                        <div class="tinyCard__t">Side effects</div>
+                        <div class="tinyCard__v">Low</div>
+                      </div>
+                      <div class="tinyCard">
+                        <div class="tinyCard__t">Consistency</div>
+                        <div class="tinyCard__v">High</div>
+                      </div>
+                      <div class="tinyCard">
+                        <div class="tinyCard__t">Mood</div>
+                        <div class="tinyCard__v">Stable</div>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="shot">
+                  <div class="shot__mock">
+                    <div class="shot__top">
+                      <div class="shot__h">Family tracking</div>
+                      <div class="shot__kpi">
+                        <span class="chip chip--indigo">3 members</span>
+                        <span class="chip chip--cyan">Alerts: low</span>
+                      </div>
+                    </div>
+                    <div class="shot__people" aria-hidden="true">
+                      <div class="person">
+                        <span class="avatar a1"></span>
+                        <div class="person__meta">
+                          <div class="person__n">Anita</div>
+                          <div class="person__s">All meds taken</div>
+                        </div>
+                        <span class="status status--ok">OK</span>
+                      </div>
+                      <div class="person">
+                        <span class="avatar a2"></span>
+                        <div class="person__meta">
+                          <div class="person__n">Rohan</div>
+                          <div class="person__s">Next: 6:00 PM</div>
+                        </div>
+                        <span class="status">Soon</span>
+                      </div>
+                      <div class="person">
+                        <span class="avatar a3"></span>
+                        <div class="person__meta">
+                          <div class="person__n">Meera</div>
+                          <div class="person__s">Missed: 1</div>
+                        </div>
+                        <span class="status status--warn">Check</span>
+                      </div>
+                    </div>
+                    <div class="shot__footer">
+                      <button class="miniBtn miniBtn--solid" type="button">
+                        Manage rules
+                      </button>
+                      <button class="miniBtn" type="button">Invite</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="carousel__controls" aria-label="Carousel controls">
+              <button class="iconBtn" type="button" data-carousel-prev>
+                <span class="sr-only">Previous</span>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M15 18 9 12l6-6"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="dots" data-carousel-dots aria-hidden="true"></div>
+              <button class="iconBtn" type="button" data-carousel-next>
+                <span class="sr-only">Next</span>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="m9 18 6-6-6-6"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials" class="section section--alt">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2 class="section__title">Trusted by busy humans</h2>
+            <p class="section__subtitle">
+              Simple enough for daily use, powerful enough for care teams.
+            </p>
+          </div>
+
+          <div class="grid grid--3">
+            <figure class="quote reveal">
+              <blockquote class="quote__text">
+                “The smart reminders feel calm, not annoying. It caught the days
+                I was rushing and kept me consistent.”
+              </blockquote>
+              <figcaption class="quote__by">
+                <span class="quote__avatar av1" aria-hidden="true"></span>
+                <div>
+                  <div class="quote__name">Priya S.</div>
+                  <div class="quote__role">Product Manager</div>
+                </div>
+              </figcaption>
+            </figure>
+
+            <figure class="quote reveal">
+              <blockquote class="quote__text">
+                “Family tracking is a game changer. I get updates without
+                hovering, and emergency alerts only when it’s truly needed.”
+              </blockquote>
+              <figcaption class="quote__by">
+                <span class="quote__avatar av2" aria-hidden="true"></span>
+                <div>
+                  <div class="quote__name">Daniel K.</div>
+                  <div class="quote__role">Caregiver</div>
+                </div>
+              </figcaption>
+            </figure>
+
+            <figure class="quote reveal">
+              <blockquote class="quote__text">
+                “The insights made it obvious which schedule worked best. My
+                adherence improved in the first week.”
+              </blockquote>
+              <figcaption class="quote__by">
+                <span class="quote__avatar av3" aria-hidden="true"></span>
+                <div>
+                  <div class="quote__name">Mei L.</div>
+                  <div class="quote__role">Nurse Educator</div>
+                </div>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="section">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2 class="section__title">Pricing</h2>
+            <p class="section__subtitle">
+              Start free. Upgrade when you want deeper insights and family
+              support.
+            </p>
+          </div>
+
+          <div class="pricing">
+            <article class="plan reveal">
+              <div class="plan__head">
+                <h3 class="plan__name">Free</h3>
+                <p class="plan__desc">For getting consistent.</p>
+              </div>
+              <div class="plan__price">
+                <span class="plan__amount">₹0</span>
+                <span class="plan__term">/ month</span>
+              </div>
+              <ul class="plan__list">
+                <li>Smart reminders</li>
+                <li>Basic adherence tracking</li>
+                <li>Medicine library lookup</li>
+              </ul>
+              <a class="btn btn--ghost btn--block" href="#cta">Try Free</a>
+            </article>
+
+            <article class="plan plan--featured reveal">
+              <div class="plan__ribbon" aria-hidden="true">Most popular</div>
+              <div class="plan__head">
+                <h3 class="plan__name">Pro</h3>
+                <p class="plan__desc">For families and power users.</p>
+              </div>
+              <div class="plan__price">
+                <span class="plan__amount">₹199</span>
+                <span class="plan__term">/ month</span>
+              </div>
+              <ul class="plan__list">
+                <li>Everything in Free</li>
+                <li>Advanced insights & reports</li>
+                <li>Family tracking</li>
+                <li>Emergency alerts & escalation</li>
+              </ul>
+              <a class="btn btn--primary btn--block" href="#cta">Go Pro</a>
+              <p class="plan__fineprint">Cancel anytime. No hidden fees.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="cta" class="section section--cta">
+        <div class="container">
+          <div class="cta reveal">
+            <div class="cta__copy">
+              <h2 class="cta__title">Start Your Healthy Routine Today</h2>
+              <p class="cta__text">
+                Download MediTrack AI and build medication habits that stick—
+                with calm, AI-powered support.
+              </p>
+            </div>
+            <div class="cta__actions">
+              <a class="btn btn--primary" href="#top">Download Now</a>
+              <a class="btn btn--ghost" href="#features">Explore Features</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <div class="brand brand--footer">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 2.5c4.8 0 8.7 3.9 8.7 8.7 0 5.6-4.6 10.2-8.2 12.1a1 1 0 0 1-1 0C7.9 21.4 3.3 16.8 3.3 11.2 3.3 6.4 7.2 2.5 12 2.5Z"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                />
+                <path
+                  d="M9.1 12.1h2.2V9.9h1.4v2.2h2.2v1.4h-2.2v2.2h-1.4v-2.2H9.1v-1.4Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </span>
+            <span class="brand__text">MediTrack AI</span>
+          </div>
+          <p class="footer__tag">
+            AI-powered medication reminders and health tracking.
+          </p>
+        </div>
+
+        <div class="footer__links" aria-label="Footer links">
+          <a href="#top">About</a>
+          <a href="#cta">Contact</a>
+          <a href="#pricing">Privacy Policy</a>
+        </div>
+
+        <div class="footer__social" aria-label="Social links">
+          <a class="iconLink" href="#" aria-label="Twitter (placeholder)">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M18 6.5c.8-.5 1.4-1.2 1.7-2.1-.7.4-1.6.7-2.4.9A3.4 3.4 0 0 0 11.4 8a9.6 9.6 0 0 1-7-3.6 3.4 3.4 0 0 0 1.1 4.6c-.7 0-1.4-.2-2-.6 0 1.6 1.1 3 2.7 3.4-.6.2-1.2.2-1.8.1.5 1.4 1.8 2.4 3.3 2.4A6.9 6.9 0 0 1 3 16.1a9.7 9.7 0 0 0 5.3 1.6c6.3 0 9.8-5.4 9.8-10.1v-.5Z"
+                stroke="currentColor"
+                stroke-width="1.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+          <a class="iconLink" href="#" aria-label="LinkedIn (placeholder)">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M6.5 9.5V18"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+              />
+              <path
+                d="M6.5 6.5h0"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+              />
+              <path
+                d="M10.5 18v-5.2c0-1.7 1-2.7 2.4-2.7 1.5 0 2.1 1 2.1 2.7V18"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M18.5 18v-5.6"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+              />
+            </svg>
+          </a>
+          <a class="iconLink" href="#" aria-label="GitHub (placeholder)">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M9 19c-4 1.5-4-2-5-2m10 4v-3.2c0-.9.3-1.6.8-2-2.7-.3-5.6-1.3-5.6-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C18.1 2 19 2.3 19 2.3c.6 1.6.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.7-2.9 5.7-5.6 6 .5.4.9 1.2.9 2.3V21"
+                stroke="currentColor"
+                stroke-width="1.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="container footer__bottom">
+        <span>© <span data-year></span> MediTrack AI. All rights reserved to Shiva Rajveer.</span>
+        <span class="footer__tiny">Fictional product • Demo landing page</span>
+      </div>
+    </footer>
+
+    <dialog class="modal" data-modal>
+      <div class="modal__panel">
+        <div class="modal__head">
+          <div class="modal__title">Watch Demo</div>
+          <button class="iconBtn" type="button" data-close-modal>
+            <span class="sr-only">Close</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M6 6l12 12M18 6 6 18"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+        </div>
+        <div class="modal__body">
+          <div class="video">
+            <div class="video__frame" role="img" aria-label="Demo video placeholder">
+              <div class="video__bg"></div>
+              <div class="video__center">
+                <span class="play" aria-hidden="true"></span>
+                <div class="video__label">Demo video placeholder</div>
+                <div class="video__sub">Swap this block with an embed later.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
